@@ -1,147 +1,95 @@
-# 🚦 VERAX – RoadGuard AI
+<p align="center">
+  <img src="assets/verax-readme-banner.png" alt="VERAX RoadGuard AI — Detect Risks. Understand Roads. Prevent Accidents." width="100%">
+</p><h1 align="center">🚦 VERAX – RoadGuard AI</h1><h3 align="center">Detect Risks. Understand Roads. Prevent Accidents.</h3><p align="center">
+  An AI-powered road safety monitoring platform for smarter, safer roads.
+</p><p align="center">
+  <img src="https://img.shields.io/badge/Project-Road%20Safety-1769ff?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Frontend-React-61DAFB?style=for-the-badge&logo=react&logoColor=black">
+  <img src="https://img.shields.io/badge/Backend-FastAPI-009688?style=for-the-badge&logo=fastapi">
+  <img src="https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+</p>🌍 About the Project
+VERAX – RoadGuard AI is an interactive road safety monitoring prototype designed to bring road monitoring, vehicle information, risk visualization, and incident workflows into one platform.
 
-\<p align="center">
-&#x20; \<img src="assets/verax-readme-banner.png" alt="VERAX RoadGuard AI Banner" width="100%">
-\</p>
+It provides an operator-focused dashboard to explore camera records, review vehicle information, inspect road-risk indicators, and manage incident records.
 
-\<h2 align="center">🚀 Detect Risks. Understand Roads. Prevent Accidents.\</h2>
-
-\<p align="center">
-&#x20; An AI-powered road safety monitoring platform for smarter and safer roads.
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Project-Road%20Safety-blue?style=for-the-badge](https://img.shields.io/badge/Project-Road%20Safety-blue?style=for-the-badge)">
-&#x20; \<img src="[https://img.shields.io/badge/Frontend-React-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/Frontend-React-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)">
-&#x20; \<img src="[https://img.shields.io/badge/Backend-FastAPI-009688?style=for-the-badge&logo=fastapi](https://img.shields.io/badge/Backend-FastAPI-009688?style=for-the-badge\&logo=fastapi)">
-&#x20; \<img src="[https://img.shields.io/badge/Language-Python-yellow?style=for-the-badge&logo=python](https://img.shields.io/badge/Language-Python-yellow?style=for-the-badge\&logo=python)">
-\</p>
-
----
-
-## 🌍 About VERAX
-
-VERAX – RoadGuard AI is an intelligent road safety monitoring platform designed to help identify potential road risks, monitor vehicle activity, visualize high-risk road segments, and support incident management.
-
-Our goal is to bring road monitoring and safety intelligence together through one interactive platform.
-
-🏆 Developed for **Road Safety Hackathon 2027 – IIT Madras**.
-
-## ✨ Key Features
-
-| Feature                   | Description                                        |
-| ------------------------- | -------------------------------------------------- |
-| 📊 Command Centre         | Centralized road safety dashboard                  |
-| 📹 Camera Management      | Manage camera records                              |
-| 👁️ Live Vision           | Video-based monitoring demonstration               |
-| 🚗 Vehicle Intelligence   | Vehicle categories and estimated speed information |
-| 🗺️ Risk Intelligence Map | Explore road segments and risk indicators          |
-| 🚨 Incident Management    | Review incidents, update status and add notes      |
-| 🛣️ Road Inspection       | Organize road-condition records                    |
-| 🧠 AI Insights            | Explore road safety insights                       |
-| ⚙️ Demo Control Centre    | Manage demonstration workflows                     |
-
-## 🛠️ Technology Stack
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,vite,js,python,fastapi,git,github,vscode](https://skillicons.dev/icons?i=react,vite,js,python,fastapi,git,github,vscode)" alt="Technology stack">
-\</p>
-
-- **Frontend:** React, Vite, JavaScript
-- **Backend:** Python, FastAPI
-- **Communication:** REST APIs
-- **Development:** VS Code, Git, GitHub
-
-## 🏗️ System Architecture
-
-```text
-        👤 User / Operator
-                |
-                ▼
-       ⚛️ React + Vite
-          Frontend
-                |
-                ▼
-          REST API
-                |
-                ▼
-        🐍 Python FastAPI
-                |
-                ▼
-       Application Logic
-                |
-                ▼
-        Demonstration Data
-                |
-                ▼
-       📊 Dashboard Response
-```
-
-## 🚀 Getting Started
-
-### Prerequisites
-
-- Node.js
-- npm
-- Python 3.10+
+Developed for the Road Safety Hackathon 2027 – IIT Madras.
+✨ Key Features
+Feature	What it does
+📊 Command Centre	Central dashboard for road-safety information and risk indicators
+📹 Camera Management	Explore and manage camera records
+👁️ Live Vision	Video-oriented road monitoring demonstration
+🚗 Vehicle Intelligence	Review vehicle categories, estimated speeds, and risk information
+🗺️ Risk Intelligence Map	Explore road segments and displayed risk levels
+🚨 Incident Management	Review incidents, update statuses, and add operator notes
+🛣️ Road Inspection	Organize and review road-condition records
+🧠 AI Insights	Explore road-safety insights in the dashboard
+⚙️ Demo Control Centre	Access and manage demonstration workflows
+🛠️ Technology Stack
+- Frontend: React, Vite, JavaScript
+- Backend: Python, FastAPI
+- API communication: REST APIs
+- Development tools: VS Code, Git, GitHub
+🏗️ System Architecture
+          User / Operator
+                 |
+                 v
+        React + Vite Frontend
+                 |
+                 v
+          REST API Requests
+                 |
+                 v
+          Python FastAPI
+                 |
+                 v
+        Application Logic
+                 |
+                 v
+         Demonstration Data
+                 |
+                 v
+         Dashboard Response
+🚀 Getting Started
+Prerequisites
 - Git
-
-### Clone the repository
-
-```bash
+- Node.js and npm
+- Python 3.10 or later
+1. Clone the repository
 git clone https://github.com/Aswini-ox/VERAX-RoadGuard-AI.git
 cd VERAX-RoadGuard-AI
-```
-
-### Install frontend dependencies
-
-```bash
+2. Install frontend dependencies
 cd frontend
 npm install
+3. Start the frontend
 npm run dev
-```
-
-### Run the backend
-
-Open another terminal, navigate to the backend directory and install its requirements:
-
-```bash
+4. Start the backend
+Open a second terminal and navigate to the backend folder that contains the project's requirements.txt file.
 pip install -r requirements.txt
-```
+Start the FastAPI app using the entry point and command configured in the project. For example, if the backend module is main.py and the FastAPI instance is named app:
+uvicorn main:app --reload
+Adjust the backend folder, module name, and command if your project uses a different entry point.
 
-Start FastAPI using the backend entry point configured in the project.
+📌 Current Project Status
+The current version is an interactive prototype using demonstration data. Its screens and workflows demonstrate dashboard navigation, camera records, video-oriented monitoring, vehicle information, risk visualization, incident management, and road inspection.
 
-## 🎯 Project Vision
-
-We aim to develop an intelligent road safety ecosystem that can help authorities understand road risks, improve monitoring, and make informed decisions to support safer roads.
-
-## 🔮 Future Enhancements
-
+The prototype should not be interpreted as a production live-CCTV detection system. Production computer vision, real-time CCTV feeds, live external data integrations, and persistent database services are future enhancements.
+🔮 Future Enhancements
 - Real-time CCTV integration
-- Advanced computer vision and vehicle detection
-- Accident-risk prediction
-- Live weather and road-condition integration
+- Production-grade computer vision and vehicle detection
+- Advanced accident-risk prediction
+- Live weather and road-condition data
 - Persistent database integration
 - Real-time alerts and notifications
-
-## 📌 Current Project Status
-
-The current version is an interactive prototype using demonstration data. Its monitoring screens, vehicle information, risk indicators and incident workflows demonstrate the intended platform experience.
-
-Production-grade live CCTV detection and real-time integrations are future development goals.
-
-## 🏆 Hackathon
-
-**Road Safety Hackathon 2027 – IIT Madras**
-
-## 👩‍💻 Developer
-
-**Aswini R I**
-
-GitHub: [@Aswini-ox](https://github.com/Aswini-ox)
-
-Project Repository: [VERAX-RoadGuard-AI](https://github.com/Aswini-ox/VERAX-RoadGuard-AI)
-
----
-
-\<p align="center">   \<h3>🚦 VERAX – RoadGuard AI\</h3>   \<b>Detect Risks. Understand Roads. Prevent Accidents.\</b>   \<br>   Building a safer tomorrow with intelligent technology. 💙 \</p>
+🎯 Project Vision
+Our vision is to develop an intelligent road-safety platform that helps authorities understand road risks, improve monitoring, and make informed decisions that support safer roads.
+🏆 Hackathon
+Road Safety Hackathon 2027 — IIT Madras
+👩‍💻 Developer
+Aswini R I
+- GitHub: @Aswini-ox
+- Repository: VERAX-RoadGuard-AI
+<p align="center">
+  <b>🚦 VERAX – RoadGuard AI</b><br>
+  <i>Detect Risks. Understand Roads. Prevent Accidents.</i><br>
+  Building a safer tomorrow with intelligent technology. 💙
+</p>
